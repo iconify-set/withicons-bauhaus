@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsBauhaus: string
 {
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:a-arrow-down */
+    case AArrowDown = 'withicons-bauhaus:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:a-arrow-up */
+    case AArrowUp = 'withicons-bauhaus:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:a-large-small */
     case ALargeSmall = 'withicons-bauhaus:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:abacus */
+    case Abacus = 'withicons-bauhaus:abacus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:accessibility */
     case Accessibility = 'withicons-bauhaus:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:alarm-clock-off */
     case AlarmClockOff = 'withicons-bauhaus:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-bauhaus:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:alert-circle */
     case AlertCircle = 'withicons-bauhaus:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:angry */
     case Angry = 'withicons-bauhaus:angry';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ant */
+    case Ant = 'withicons-bauhaus:ant';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:aperture */
     case Aperture = 'withicons-bauhaus:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:armchair */
     case Armchair = 'withicons-bauhaus:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-big-down */
+    case ArrowBigDown = 'withicons-bauhaus:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-big-left */
+    case ArrowBigLeft = 'withicons-bauhaus:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-big-right */
+    case ArrowBigRight = 'withicons-bauhaus:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-big-up */
     case ArrowBigUp = 'withicons-bauhaus:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-bauhaus:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-down-up */
+    case ArrowDownUp = 'withicons-bauhaus:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-left */
     case ArrowLeft = 'withicons-bauhaus:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-right */
     case ArrowRight = 'withicons-bauhaus:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-right-left */
+    case ArrowRightLeft = 'withicons-bauhaus:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-bauhaus:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-bauhaus:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:avocado */
+    case Avocado = 'withicons-bauhaus:avocado';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:award */
     case Award = 'withicons-bauhaus:award';
 
@@ -298,14 +331,26 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-bauhaus:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-help */
+    case BadgeHelp = 'withicons-bauhaus:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-info */
     case BadgeInfo = 'withicons-bauhaus:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-minus */
+    case BadgeMinus = 'withicons-bauhaus:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-percent */
     case BadgePercent = 'withicons-bauhaus:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-plus */
+    case BadgePlus = 'withicons-bauhaus:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:badge-x */
     case BadgeX = 'withicons-bauhaus:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:baggage-claim */
+    case BaggageClaim = 'withicons-bauhaus:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:baguette */
     case Baguette = 'withicons-bauhaus:baguette';
@@ -327,6 +372,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:banknote */
     case Banknote = 'withicons-bauhaus:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-bauhaus:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:barcode */
     case Barcode = 'withicons-bauhaus:barcode';
@@ -363,6 +411,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bed */
     case Bed = 'withicons-bauhaus:bed';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bed-double */
+    case BedDouble = 'withicons-bauhaus:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bed-single */
+    case BedSingle = 'withicons-bauhaus:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bee */
     case Bee = 'withicons-bauhaus:bee';
@@ -412,11 +466,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:black-cat */
     case BlackCat = 'withicons-bauhaus:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:blinds */
+    case Blinds = 'withicons-bauhaus:blinds';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:blocks */
     case Blocks = 'withicons-bauhaus:blocks';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bluetooth */
     case Bluetooth = 'withicons-bauhaus:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bluetooth-connected */
+    case BluetoothConnected = 'withicons-bauhaus:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bluetooth-off */
     case BluetoothOff = 'withicons-bauhaus:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:book */
     case Book = 'withicons-bauhaus:book';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:book-heart */
+    case BookHeart = 'withicons-bauhaus:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:book-marked */
     case BookMarked = 'withicons-bauhaus:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:boxes */
     case Boxes = 'withicons-bauhaus:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:boxing-glove */
+    case BoxingGlove = 'withicons-bauhaus:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:braces */
     case Braces = 'withicons-bauhaus:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:briefcase-medical */
     case BriefcaseMedical = 'withicons-bauhaus:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:bring-to-front */
+    case BringToFront = 'withicons-bauhaus:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:broom */
     case Broom = 'withicons-bauhaus:broom';
@@ -517,11 +586,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cable */
     case Cable = 'withicons-bauhaus:cable';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cable-car */
+    case CableCar = 'withicons-bauhaus:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cactus */
     case Cactus = 'withicons-bauhaus:cactus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cake */
     case Cake = 'withicons-bauhaus:cake';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cake-slice */
+    case CakeSlice = 'withicons-bauhaus:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calculator */
     case Calculator = 'withicons-bauhaus:calculator';
@@ -535,8 +610,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-clock */
     case CalendarClock = 'withicons-bauhaus:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-cog */
+    case CalendarCog = 'withicons-bauhaus:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-dates */
+    case CalendarDates = 'withicons-bauhaus:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-days */
     case CalendarDays = 'withicons-bauhaus:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-fold */
+    case CalendarFold = 'withicons-bauhaus:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:calendar-heart */
     case CalendarHeart = 'withicons-bauhaus:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:camera-off */
     case CameraOff = 'withicons-bauhaus:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:camera-plus */
+    case CameraPlus = 'withicons-bauhaus:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:candy */
     case Candy = 'withicons-bauhaus:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:car-front */
     case CarFront = 'withicons-bauhaus:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:caravan */
+    case Caravan = 'withicons-bauhaus:caravan';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:carrot */
     case Carrot = 'withicons-bauhaus:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cash-register */
     case CashRegister = 'withicons-bauhaus:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cassette-tape */
+    case CassetteTape = 'withicons-bauhaus:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cast */
     case Cast = 'withicons-bauhaus:cast';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:castle */
+    case Castle = 'withicons-bauhaus:castle';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cat */
     case Cat = 'withicons-bauhaus:cat';
@@ -634,6 +730,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-bauhaus:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-bubble */
+    case ChartBubble = 'withicons-bauhaus:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-candlestick */
     case ChartCandlestick = 'withicons-bauhaus:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-gantt */
     case ChartGantt = 'withicons-bauhaus:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-histogram */
+    case ChartHistogram = 'withicons-bauhaus:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-line */
     case ChartLine = 'withicons-bauhaus:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-pie */
     case ChartPie = 'withicons-bauhaus:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-radar */
+    case ChartRadar = 'withicons-bauhaus:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-scatter */
     case ChartScatter = 'withicons-bauhaus:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-spline */
     case ChartSpline = 'withicons-bauhaus:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-treemap */
+    case ChartTreemap = 'withicons-bauhaus:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chart-waterfall */
+    case ChartWaterfall = 'withicons-bauhaus:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:check */
     case Check = 'withicons-bauhaus:check';
@@ -717,6 +828,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chevrons-up-down */
     case ChevronsUpDown = 'withicons-bauhaus:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chili */
+    case Chili = 'withicons-bauhaus:chili';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:chinese-knot */
     case ChineseKnot = 'withicons-bauhaus:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:clock-check */
     case ClockCheck = 'withicons-bauhaus:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:clock-plus */
+    case ClockPlus = 'withicons-bauhaus:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:close */
     case Close = 'withicons-bauhaus:close';
 
@@ -853,8 +970,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cloud-lightning */
     case CloudLightning = 'withicons-bauhaus:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cloud-lock */
+    case CloudLock = 'withicons-bauhaus:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cloud-moon */
     case CloudMoon = 'withicons-bauhaus:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-bauhaus:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cloud-off */
     case CloudOff = 'withicons-bauhaus:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:contact */
     case Contact = 'withicons-bauhaus:contact';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:contact-round */
+    case ContactRound = 'withicons-bauhaus:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:contactless */
     case Contactless = 'withicons-bauhaus:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:copy-check */
     case CopyCheck = 'withicons-bauhaus:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:copy-plus */
+    case CopyPlus = 'withicons-bauhaus:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:corner-down-left */
     case CornerDownLeft = 'withicons-bauhaus:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:corner-up-right */
     case CornerUpRight = 'withicons-bauhaus:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cow */
+    case Cow = 'withicons-bauhaus:cow';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:cpu */
     case Cpu = 'withicons-bauhaus:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:crown */
     case Crown = 'withicons-bauhaus:crown';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:crutch */
+    case Crutch = 'withicons-bauhaus:crutch';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:crystal-ball */
     case CrystalBall = 'withicons-bauhaus:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:dollar-sign */
     case DollarSign = 'withicons-bauhaus:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:dolphin */
+    case Dolphin = 'withicons-bauhaus:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:donut */
     case Donut = 'withicons-bauhaus:donut';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:door-closed */
     case DoorClosed = 'withicons-bauhaus:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:door-lock */
+    case DoorLock = 'withicons-bauhaus:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:door-open */
     case DoorOpen = 'withicons-bauhaus:door-open';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:download */
     case Download = 'withicons-bauhaus:download';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:drafting-compass */
+    case DraftingCompass = 'withicons-bauhaus:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:drag-handle */
     case DragHandle = 'withicons-bauhaus:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:droplet */
     case Droplet = 'withicons-bauhaus:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:droplet-off */
+    case DropletOff = 'withicons-bauhaus:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:droplets */
     case Droplets = 'withicons-bauhaus:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:egg */
     case Egg = 'withicons-bauhaus:egg';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:egg-fried */
+    case EggFried = 'withicons-bauhaus:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:elephant */
+    case Elephant = 'withicons-bauhaus:elephant';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:eraser */
     case Eraser = 'withicons-bauhaus:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:fence */
     case Fence = 'withicons-bauhaus:fence';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ferris-wheel */
+    case FerrisWheel = 'withicons-bauhaus:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file */
     case File = 'withicons-bauhaus:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-audio */
     case FileAudio = 'withicons-bauhaus:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-badge */
+    case FileBadge = 'withicons-bauhaus:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-box */
+    case FileBox = 'withicons-bauhaus:file-box';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-chart */
     case FileChart = 'withicons-bauhaus:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-down */
     case FileDown = 'withicons-bauhaus:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-heart */
+    case FileHeart = 'withicons-bauhaus:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-image */
     case FileImage = 'withicons-bauhaus:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-json */
     case FileJson = 'withicons-bauhaus:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-key */
+    case FileKey = 'withicons-bauhaus:file-key';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-lock */
     case FileLock = 'withicons-bauhaus:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-question */
     case FileQuestion = 'withicons-bauhaus:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-scan */
+    case FileScan = 'withicons-bauhaus:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-search */
     case FileSearch = 'withicons-bauhaus:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-signature */
+    case FileSignature = 'withicons-bauhaus:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-spreadsheet */
     case FileSpreadsheet = 'withicons-bauhaus:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-symlink */
+    case FileSymlink = 'withicons-bauhaus:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-terminal */
+    case FileTerminal = 'withicons-bauhaus:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-text */
     case FileText = 'withicons-bauhaus:file-text';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-up */
     case FileUp = 'withicons-bauhaus:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-user */
+    case FileUser = 'withicons-bauhaus:file-user';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:file-video */
     case FileVideo = 'withicons-bauhaus:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:fingerprint */
     case Fingerprint = 'withicons-bauhaus:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:fire-extinguisher */
+    case FireExtinguisher = 'withicons-bauhaus:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:firecracker */
     case Firecracker = 'withicons-bauhaus:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:fish */
     case Fish = 'withicons-bauhaus:fish';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:fishing-rod */
+    case FishingRod = 'withicons-bauhaus:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flag */
     case Flag = 'withicons-bauhaus:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flask-conical */
     case FlaskConical = 'withicons-bauhaus:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flask-round */
+    case FlaskRound = 'withicons-bauhaus:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flip-horizontal */
     case FlipHorizontal = 'withicons-bauhaus:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flower */
     case Flower = 'withicons-bauhaus:flower';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:flower-2 */
+    case Flower_2 = 'withicons-bauhaus:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder */
     case Folder = 'withicons-bauhaus:folder';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-archive */
+    case FolderArchive = 'withicons-bauhaus:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-check */
     case FolderCheck = 'withicons-bauhaus:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-closed */
+    case FolderClosed = 'withicons-bauhaus:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-code */
+    case FolderCode = 'withicons-bauhaus:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-cog */
+    case FolderCog = 'withicons-bauhaus:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-down */
     case FolderDown = 'withicons-bauhaus:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-git */
+    case FolderGit = 'withicons-bauhaus:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-heart */
+    case FolderHeart = 'withicons-bauhaus:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-input */
+    case FolderInput = 'withicons-bauhaus:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-kanban */
+    case FolderKanban = 'withicons-bauhaus:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-key */
+    case FolderKey = 'withicons-bauhaus:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-lock */
     case FolderLock = 'withicons-bauhaus:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-open */
     case FolderOpen = 'withicons-bauhaus:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-output */
+    case FolderOutput = 'withicons-bauhaus:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-pen */
+    case FolderPen = 'withicons-bauhaus:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-plus */
     case FolderPlus = 'withicons-bauhaus:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-search */
     case FolderSearch = 'withicons-bauhaus:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-sync */
+    case FolderSync = 'withicons-bauhaus:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:folder-tree */
     case FolderTree = 'withicons-bauhaus:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:footprints */
     case Footprints = 'withicons-bauhaus:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:forklift */
+    case Forklift = 'withicons-bauhaus:forklift';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:forward */
     case Forward = 'withicons-bauhaus:forward';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:french-fries */
+    case FrenchFries = 'withicons-bauhaus:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:frown */
     case Frown = 'withicons-bauhaus:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:git-branch-plus */
     case GitBranchPlus = 'withicons-bauhaus:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:git-cherry-pick */
+    case GitCherryPick = 'withicons-bauhaus:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:git-commit */
     case GitCommit = 'withicons-bauhaus:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:grid-2x2 */
     case Grid_2x2 = 'withicons-bauhaus:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:grid-3x3 */
+    case Grid_3x3 = 'withicons-bauhaus:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:grip-horizontal */
     case GripHorizontal = 'withicons-bauhaus:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:gulal */
     case Gulal = 'withicons-bauhaus:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ham */
+    case Ham = 'withicons-bauhaus:ham';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hammer */
     case Hammer = 'withicons-bauhaus:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-coins */
     case HandCoins = 'withicons-bauhaus:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-grab */
+    case HandGrab = 'withicons-bauhaus:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-heart */
     case HandHeart = 'withicons-bauhaus:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-helping */
+    case HandHelping = 'withicons-bauhaus:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-metal */
+    case HandMetal = 'withicons-bauhaus:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hand-sanitizer */
+    case HandSanitizer = 'withicons-bauhaus:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:handshake */
     case Handshake = 'withicons-bauhaus:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:heading-3 */
     case Heading_3 = 'withicons-bauhaus:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:heading-4 */
+    case Heading_4 = 'withicons-bauhaus:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:headphones */
     case Headphones = 'withicons-bauhaus:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:history */
     case History = 'withicons-bauhaus:history';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hockey */
+    case Hockey = 'withicons-bauhaus:hockey';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:holi-splash */
     case HoliSplash = 'withicons-bauhaus:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hospital */
     case Hospital = 'withicons-bauhaus:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hospital-bed */
+    case HospitalBed = 'withicons-bauhaus:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hot-cocoa */
     case HotCocoa = 'withicons-bauhaus:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hot-dog */
+    case HotDog = 'withicons-bauhaus:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:hotel */
     case Hotel = 'withicons-bauhaus:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ice-cream */
     case IceCream = 'withicons-bauhaus:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-bauhaus:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:id-card */
     case IdCard = 'withicons-bauhaus:id-card';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image */
     case Image = 'withicons-bauhaus:image';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-down */
+    case ImageDown = 'withicons-bauhaus:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-minus */
+    case ImageMinus = 'withicons-bauhaus:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-off */
     case ImageOff = 'withicons-bauhaus:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-play */
+    case ImagePlay = 'withicons-bauhaus:image-play';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-plus */
     case ImagePlus = 'withicons-bauhaus:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-sparkles */
     case ImageSparkles = 'withicons-bauhaus:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:image-up */
+    case ImageUp = 'withicons-bauhaus:image-up';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:images */
     case Images = 'withicons-bauhaus:images';
@@ -1537,6 +1822,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:info-circle */
     case InfoCircle = 'withicons-bauhaus:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:iron */
+    case Iron = 'withicons-bauhaus:iron';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:italic */
     case Italic = 'withicons-bauhaus:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:kanban */
     case Kanban = 'withicons-bauhaus:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:kayak */
+    case Kayak = 'withicons-bauhaus:kayak';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:key */
     case Key = 'withicons-bauhaus:key';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:key-round */
     case KeyRound = 'withicons-bauhaus:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:key-square */
+    case KeySquare = 'withicons-bauhaus:key-square';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:keyboard */
     case Keyboard = 'withicons-bauhaus:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:keyboard-off */
+    case KeyboardOff = 'withicons-bauhaus:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:kite */
     case Kite = 'withicons-bauhaus:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:laddoo */
     case Laddoo = 'withicons-bauhaus:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ladybug */
+    case Ladybug = 'withicons-bauhaus:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lamp */
     case Lamp = 'withicons-bauhaus:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lamp-ceiling */
+    case LampCeiling = 'withicons-bauhaus:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lamp-desk */
     case LampDesk = 'withicons-bauhaus:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lamp-floor */
+    case LampFloor = 'withicons-bauhaus:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:landmark */
     case Landmark = 'withicons-bauhaus:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:layout-list */
     case LayoutList = 'withicons-bauhaus:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-bauhaus:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:layout-template */
     case LayoutTemplate = 'withicons-bauhaus:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:leaf */
     case Leaf = 'withicons-bauhaus:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:leafy-green */
+    case LeafyGreen = 'withicons-bauhaus:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:library */
     case Library = 'withicons-bauhaus:library';
@@ -1623,6 +1935,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lightbulb-off */
     case LightbulbOff = 'withicons-bauhaus:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lighthouse */
+    case Lighthouse = 'withicons-bauhaus:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:link */
     case Link = 'withicons-bauhaus:link';
@@ -1639,6 +1954,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-checks */
     case ListChecks = 'withicons-bauhaus:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-collapse */
+    case ListCollapse = 'withicons-bauhaus:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-filter */
     case ListFilter = 'withicons-bauhaus:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-plus */
     case ListPlus = 'withicons-bauhaus:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-start */
+    case ListStart = 'withicons-bauhaus:list-start';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-todo */
     case ListTodo = 'withicons-bauhaus:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-tree */
     case ListTree = 'withicons-bauhaus:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-video */
+    case ListVideo = 'withicons-bauhaus:list-video';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:list-x */
     case ListX = 'withicons-bauhaus:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:loader-circle */
     case LoaderCircle = 'withicons-bauhaus:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-bauhaus:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:locate-fixed */
     case LocateFixed = 'withicons-bauhaus:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lunar-drum */
     case LunarDrum = 'withicons-bauhaus:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:lungs */
+    case Lungs = 'withicons-bauhaus:lungs';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:magnet */
     case Magnet = 'withicons-bauhaus:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:map-pin-check */
     case MapPinCheck = 'withicons-bauhaus:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:map-pin-house */
+    case MapPinHouse = 'withicons-bauhaus:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:map-pin-off */
     case MapPinOff = 'withicons-bauhaus:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:map-pin-plus */
     case MapPinPlus = 'withicons-bauhaus:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:map-pinned */
+    case MapPinned = 'withicons-bauhaus:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:marigold */
     case Marigold = 'withicons-bauhaus:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:megaphone */
     case Megaphone = 'withicons-bauhaus:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:megaphone-off */
+    case MegaphoneOff = 'withicons-bauhaus:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:meh */
     case Meh = 'withicons-bauhaus:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-more */
     case MessageCircleMore = 'withicons-bauhaus:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-off */
+    case MessageCircleOff = 'withicons-bauhaus:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-plus */
     case MessageCirclePlus = 'withicons-bauhaus:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-question */
     case MessageCircleQuestion = 'withicons-bauhaus:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-reply */
+    case MessageCircleReply = 'withicons-bauhaus:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-warning */
+    case MessageCircleWarning = 'withicons-bauhaus:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-circle-x */
+    case MessageCircleX = 'withicons-bauhaus:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square */
     case MessageSquare = 'withicons-bauhaus:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-dot */
     case MessageSquareDot = 'withicons-bauhaus:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-heart */
+    case MessageSquareHeart = 'withicons-bauhaus:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-more */
+    case MessageSquareMore = 'withicons-bauhaus:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-plus */
     case MessageSquarePlus = 'withicons-bauhaus:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-quote */
+    case MessageSquareQuote = 'withicons-bauhaus:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:message-square-text */
     case MessageSquareText = 'withicons-bauhaus:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:messages */
     case Messages = 'withicons-bauhaus:messages';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:messages-square */
+    case MessagesSquare = 'withicons-bauhaus:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:mic-2 */
+    case Mic_2 = 'withicons-bauhaus:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:mic-vocal */
     case MicVocal = 'withicons-bauhaus:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor */
     case Monitor = 'withicons-bauhaus:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor-check */
+    case MonitorCheck = 'withicons-bauhaus:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor-off */
     case MonitorOff = 'withicons-bauhaus:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor-play */
+    case MonitorPlay = 'withicons-bauhaus:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor-smartphone */
     case MonitorSmartphone = 'withicons-bauhaus:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:monitor-speaker */
+    case MonitorSpeaker = 'withicons-bauhaus:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:moon */
     case Moon = 'withicons-bauhaus:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:move */
     case Move = 'withicons-bauhaus:move';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:move-diagonal */
+    case MoveDiagonal = 'withicons-bauhaus:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:mushroom */
     case Mushroom = 'withicons-bauhaus:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:music-note */
     case MusicNote = 'withicons-bauhaus:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:music-off */
+    case MusicOff = 'withicons-bauhaus:music-off';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:navigation */
     case Navigation = 'withicons-bauhaus:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:octagon-x */
     case OctagonX = 'withicons-bauhaus:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:octopus */
+    case Octopus = 'withicons-bauhaus:octopus';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:oven */
     case Oven = 'withicons-bauhaus:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:package-plus */
     case PackagePlus = 'withicons-bauhaus:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:package-search */
+    case PackageSearch = 'withicons-bauhaus:package-search';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:package-x */
     case PackageX = 'withicons-bauhaus:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:panel-bottom */
     case PanelBottom = 'withicons-bauhaus:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:panel-left */
+    case PanelLeft = 'withicons-bauhaus:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:panel-left-close */
     case PanelLeftClose = 'withicons-bauhaus:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:paw-print */
     case PawPrint = 'withicons-bauhaus:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:peach */
+    case Peach = 'withicons-bauhaus:peach';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:peacock-feather */
     case PeacockFeather = 'withicons-bauhaus:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pear */
+    case Pear = 'withicons-bauhaus:pear';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pen-line */
     case PenLine = 'withicons-bauhaus:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pencil */
     case Pencil = 'withicons-bauhaus:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pencil-off */
+    case PencilOff = 'withicons-bauhaus:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pencil-ruler */
     case PencilRuler = 'withicons-bauhaus:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:percent */
     case Percent = 'withicons-bauhaus:percent';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:person-cycling */
+    case PersonCycling = 'withicons-bauhaus:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:person-dancing */
+    case PersonDancing = 'withicons-bauhaus:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:person-running */
     case PersonRunning = 'withicons-bauhaus:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:person-swimming */
     case PersonSwimming = 'withicons-bauhaus:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:person-walking */
+    case PersonWalking = 'withicons-bauhaus:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:phone */
     case Phone = 'withicons-bauhaus:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:phone-outgoing */
     case PhoneOutgoing = 'withicons-bauhaus:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:phone-plus */
+    case PhonePlus = 'withicons-bauhaus:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:piano */
     case Piano = 'withicons-bauhaus:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pin-off */
     case PinOff = 'withicons-bauhaus:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pinata */
+    case Pinata = 'withicons-bauhaus:pinata';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pipette */
     case Pipette = 'withicons-bauhaus:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:plum-blossom */
     case PlumBlossom = 'withicons-bauhaus:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:plumbob */
+    case Plumbob = 'withicons-bauhaus:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:plus */
     case Plus = 'withicons-bauhaus:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:popcorn */
     case Popcorn = 'withicons-bauhaus:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:postcard */
+    case Postcard = 'withicons-bauhaus:postcard';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:potted-plant */
     case PottedPlant = 'withicons-bauhaus:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:presentation */
     case Presentation = 'withicons-bauhaus:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:pretzel */
+    case Pretzel = 'withicons-bauhaus:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:printer */
     case Printer = 'withicons-bauhaus:printer';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:printer-check */
+    case PrinterCheck = 'withicons-bauhaus:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:projector */
     case Projector = 'withicons-bauhaus:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rangoli-pattern */
     case RangoliPattern = 'withicons-bauhaus:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rat */
+    case Rat = 'withicons-bauhaus:rat';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:receipt */
     case Receipt = 'withicons-bauhaus:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:redo */
     case Redo = 'withicons-bauhaus:redo';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:redo-2 */
+    case Redo_2 = 'withicons-bauhaus:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:refresh */
     case Refresh = 'withicons-bauhaus:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rocket */
     case Rocket = 'withicons-bauhaus:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:roller-coaster */
+    case RollerCoaster = 'withicons-bauhaus:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rolling-pin */
     case RollingPin = 'withicons-bauhaus:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rose-bouquet */
     case RoseBouquet = 'withicons-bauhaus:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rotate-3d */
+    case Rotate_3d = 'withicons-bauhaus:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rotate-ccw */
     case RotateCcw = 'withicons-bauhaus:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rss */
     case Rss = 'withicons-bauhaus:rss';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:rugby */
+    case Rugby = 'withicons-bauhaus:rugby';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ruler */
     case Ruler = 'withicons-bauhaus:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:scan-face */
     case ScanFace = 'withicons-bauhaus:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:scan-line */
+    case ScanLine = 'withicons-bauhaus:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:scan-qr-code */
+    case ScanQrCode = 'withicons-bauhaus:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:scan-search */
     case ScanSearch = 'withicons-bauhaus:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:screen-share */
     case ScreenShare = 'withicons-bauhaus:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:screen-share-off */
+    case ScreenShareOff = 'withicons-bauhaus:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:screwdriver */
     case Screwdriver = 'withicons-bauhaus:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:send-horizontal */
     case SendHorizontal = 'withicons-bauhaus:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:send-to-back */
+    case SendToBack = 'withicons-bauhaus:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:server */
     case Server = 'withicons-bauhaus:server';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:server-cog */
     case ServerCog = 'withicons-bauhaus:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:server-crash */
+    case ServerCrash = 'withicons-bauhaus:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:server-off */
     case ServerOff = 'withicons-bauhaus:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shield-alert */
     case ShieldAlert = 'withicons-bauhaus:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shield-ban */
+    case ShieldBan = 'withicons-bauhaus:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shield-check */
     case ShieldCheck = 'withicons-bauhaus:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-bauhaus:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shield-half */
     case ShieldHalf = 'withicons-bauhaus:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shirt */
     case Shirt = 'withicons-bauhaus:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shoe */
+    case Shoe = 'withicons-bauhaus:shoe';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shopping-bag */
     case ShoppingBag = 'withicons-bauhaus:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-bauhaus:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shopping-cart-x */
+    case ShoppingCartX = 'withicons-bauhaus:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shovel */
     case Shovel = 'withicons-bauhaus:shovel';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shower-head */
     case ShowerHead = 'withicons-bauhaus:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shrimp */
+    case Shrimp = 'withicons-bauhaus:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:shuffle */
     case Shuffle = 'withicons-bauhaus:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:signal */
     case Signal = 'withicons-bauhaus:signal';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:signal-high */
+    case SignalHigh = 'withicons-bauhaus:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:signal-zero */
+    case SignalZero = 'withicons-bauhaus:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:signature */
     case Signature = 'withicons-bauhaus:signature';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:signpost */
     case Signpost = 'withicons-bauhaus:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sim-card */
+    case SimCard = 'withicons-bauhaus:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:siren */
     case Siren = 'withicons-bauhaus:siren';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:skateboard */
+    case Skateboard = 'withicons-bauhaus:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:skip-back */
     case SkipBack = 'withicons-bauhaus:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sliders */
     case Sliders = 'withicons-bauhaus:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-bauhaus:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:smartphone */
     case Smartphone = 'withicons-bauhaus:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:smartphone-charging */
     case SmartphoneCharging = 'withicons-bauhaus:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:smartphone-lock */
+    case SmartphoneLock = 'withicons-bauhaus:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:smartphone-message */
     case SmartphoneMessage = 'withicons-bauhaus:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:smile-plus */
     case SmilePlus = 'withicons-bauhaus:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:snail */
+    case Snail = 'withicons-bauhaus:snail';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:snake */
+    case Snake = 'withicons-bauhaus:snake';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:snow-globe */
     case SnowGlobe = 'withicons-bauhaus:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:snowboard */
+    case Snowboard = 'withicons-bauhaus:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:snowflake */
     case Snowflake = 'withicons-bauhaus:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:split */
     case Split = 'withicons-bauhaus:split';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:spray-can */
+    case SprayCan = 'withicons-bauhaus:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sprout */
     case Sprout = 'withicons-bauhaus:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-minus */
     case SquareMinus = 'withicons-bauhaus:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-play */
+    case SquarePlay = 'withicons-bauhaus:square-play';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-plus */
     case SquarePlus = 'withicons-bauhaus:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-bauhaus:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-terminal */
     case SquareTerminal = 'withicons-bauhaus:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:square-x */
     case SquareX = 'withicons-bauhaus:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:squirrel */
+    case Squirrel = 'withicons-bauhaus:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:stamp */
     case Stamp = 'withicons-bauhaus:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sun-moon */
     case SunMoon = 'withicons-bauhaus:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sun-snow */
+    case SunSnow = 'withicons-bauhaus:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:sunrise */
     case Sunrise = 'withicons-bauhaus:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:superscript */
     case Superscript = 'withicons-bauhaus:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:surfboard */
+    case Surfboard = 'withicons-bauhaus:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:surprised */
     case Surprised = 'withicons-bauhaus:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tablet */
     case Tablet = 'withicons-bauhaus:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tablet-smartphone */
+    case TabletSmartphone = 'withicons-bauhaus:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:taco */
+    case Taco = 'withicons-bauhaus:taco';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tag */
     case Tag = 'withicons-bauhaus:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:text-cursor-input */
     case TextCursorInput = 'withicons-bauhaus:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:text-quote */
+    case TextQuote = 'withicons-bauhaus:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:text-search */
     case TextSearch = 'withicons-bauhaus:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ticket */
     case Ticket = 'withicons-bauhaus:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ticket-check */
+    case TicketCheck = 'withicons-bauhaus:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ticket-percent */
     case TicketPercent = 'withicons-bauhaus:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tickets-plane */
+    case TicketsPlane = 'withicons-bauhaus:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:timer */
     case Timer = 'withicons-bauhaus:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:timer-reset */
     case TimerReset = 'withicons-bauhaus:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:toaster */
+    case Toaster = 'withicons-bauhaus:toaster';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:toggle */
     case Toggle = 'withicons-bauhaus:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:toggle-right */
+    case ToggleRight = 'withicons-bauhaus:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:toilet */
     case Toilet = 'withicons-bauhaus:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tornado */
     case Tornado = 'withicons-bauhaus:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tractor */
+    case Tractor = 'withicons-bauhaus:tractor';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:traffic-cone */
     case TrafficCone = 'withicons-bauhaus:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:train */
     case Train = 'withicons-bauhaus:train';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tram-front */
+    case TramFront = 'withicons-bauhaus:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trash */
     case Trash = 'withicons-bauhaus:trash';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trash-2 */
     case Trash_2 = 'withicons-bauhaus:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trash-x */
+    case TrashX = 'withicons-bauhaus:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tree-deciduous */
     case TreeDeciduous = 'withicons-bauhaus:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trending-up */
     case TrendingUp = 'withicons-bauhaus:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trending-up-down */
+    case TrendingUpDown = 'withicons-bauhaus:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:triangle */
     case Triangle = 'withicons-bauhaus:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:truck */
     case Truck = 'withicons-bauhaus:truck';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:trumpet */
+    case Trumpet = 'withicons-bauhaus:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:turtle */
     case Turtle = 'withicons-bauhaus:turtle';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tv */
     case Tv = 'withicons-bauhaus:tv';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:tv-minimal */
+    case TvMinimal = 'withicons-bauhaus:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:type */
     case Type = 'withicons-bauhaus:type';
@@ -2800,11 +3355,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:umbrella */
     case Umbrella = 'withicons-bauhaus:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:umbrella-off */
+    case UmbrellaOff = 'withicons-bauhaus:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:underline */
     case Underline = 'withicons-bauhaus:underline';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:undo */
     case Undo = 'withicons-bauhaus:undo';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:undo-2 */
+    case Undo_2 = 'withicons-bauhaus:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:ungroup */
     case Ungroup = 'withicons-bauhaus:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-heart */
     case UserHeart = 'withicons-bauhaus:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-key */
+    case UserKey = 'withicons-bauhaus:user-key';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-lock */
     case UserLock = 'withicons-bauhaus:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-round */
     case UserRound = 'withicons-bauhaus:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-round-check */
+    case UserRoundCheck = 'withicons-bauhaus:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-round-plus */
+    case UserRoundPlus = 'withicons-bauhaus:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:user-search */
     case UserSearch = 'withicons-bauhaus:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:users-round */
     case UsersRound = 'withicons-bauhaus:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:users-x */
+    case UsersX = 'withicons-bauhaus:users-x';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:utensils */
     case Utensils = 'withicons-bauhaus:utensils';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:utensils-crossed */
     case UtensilsCrossed = 'withicons-bauhaus:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:vacuum */
+    case Vacuum = 'withicons-bauhaus:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:variable */
     case Variable = 'withicons-bauhaus:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:video-plus */
     case VideoPlus = 'withicons-bauhaus:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:violin */
+    case Violin = 'withicons-bauhaus:violin';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:virus */
     case Virus = 'withicons-bauhaus:virus';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:voicemail */
     case Voicemail = 'withicons-bauhaus:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:volcano */
+    case Volcano = 'withicons-bauhaus:volcano';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:volleyball */
     case Volleyball = 'withicons-bauhaus:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:vr-headset */
     case VrHeadset = 'withicons-bauhaus:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:walkie-talkie */
+    case WalkieTalkie = 'withicons-bauhaus:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wallet */
     case Wallet = 'withicons-bauhaus:wallet';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wallet-cards */
     case WalletCards = 'withicons-bauhaus:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wallet-minimal */
+    case WalletMinimal = 'withicons-bauhaus:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wand */
     case Wand = 'withicons-bauhaus:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:water-balloon */
     case WaterBalloon = 'withicons-bauhaus:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:watermelon */
+    case Watermelon = 'withicons-bauhaus:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:waves */
     case Waves = 'withicons-bauhaus:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsBauhaus: string
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:weight */
     case Weight = 'withicons-bauhaus:weight';
 
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:whale */
+    case Whale = 'withicons-bauhaus:whale';
+
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wheat */
     case Wheat = 'withicons-bauhaus:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:whistle */
+    case Whistle = 'withicons-bauhaus:whistle';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:wifi */
     case Wifi = 'withicons-bauhaus:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsBauhaus: string
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:workflow */
     case Workflow = 'withicons-bauhaus:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:worm */
+    case Worm = 'withicons-bauhaus:worm';
 
     /** @see https://icones.js.org/collection/withicons-bauhaus?icon=withicons-bauhaus:worried */
     case Worried = 'withicons-bauhaus:worried';
